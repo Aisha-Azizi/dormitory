@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.signContent{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.signup{
+    border: solid 1px #007ea7;
+    border-radius: 5px;
+    height: 440px;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+}
+
+form div{
+    width: 400px;
+}
+
+form h1{
+    color: #007ea7;
+}
+
+.inp{
+    width: 100%;
+    padding: 10px;
+    border: solid gray 1px;
+    border-radius: 5px;
+    outline: none;
+    margin-top: 2px;
+}
+
+.inp:focus{
+    border-color: #007ea7;
+    border-width: 2px;
+}
+
+
+.label{
+    font-size: smaller;
+    background-color: white;
+    margin-left: 20px;
+    padding: 5px;
+    color: #007ea7;;
+    position: relative;
+    top: 10px;
+}
+
+.radio div{
+    width: fit-content;
+}
+
+.radio{
+    display: flex;
+    justify-content: space-evenly;
+    color: gray;
+    border: solid gray 1px;
+    padding: 10px 0px;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+
+[type = submit]{
+color: white;
+background-color: #007ea7;
+width: 400px;
+border: none;
+outline: none;
+padding: 12px;
+border-radius: 5px;
+margin-top: 15px;
+}

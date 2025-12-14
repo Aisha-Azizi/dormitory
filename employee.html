@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>بيانات الموظف</title>
+  <link rel="stylesheet" href="css/student.css">
+  <link rel="stylesheet" href="css/employee.css">
+</head>
+<body>
+  <div class="container">
+    <form id="employeeForm">
+      <h1>بيانات الموظف</h1>
+
+      <div class="wid">
+        <label for="name">اسم الموظف</label><br>
+        <input type="text" id="name" name="employeeName" required>
+      </div>
+
+      <div class="wid">
+        <label for="age">العمر</label><br>
+        <input type="number" id="age" name="age" min="20">
+      </div>
+
+      <div class="wid">
+        <label for="blood">زمرة الدم</label><br>
+        <input type="text" id="blood" name="blood">
+      </div>
+
+      <div class="wid">
+        <label for="state">الحالة الإجتماعية</label><br>
+        <input type="text" id="state" name="state">
+      </div>
+
+      <div class="wid">
+        <label for="job">الوظيفة</label><br>
+        <select id="job" name="job" required>
+          <option value="security">موظف أمن</option>
+          <option value="services">موظف خدمات</option>
+        </select>
+      </div>
+
+      <div class="wid">
+        <input type="submit" value="متابعة">
+      </div>
+    </form>
+  </div>
+
+  <script src="js/employee.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student</title>
+    <link rel="stylesheet" href="css/student.css">
+</head>
+<body>
+    <div class="container">
+        <form id="studentForm" action="QRcode.html" method="get">
+            <h1>Student Page</h1>
+
+             <div class="wid">
+            <label for="studentFirstName">الاسم الأول</label><br>
+            <input type="text" id="studentFirstName" name="firstName" required>
+            </div>
+
+            <div class="wid">
+             <label for="studentSecondName">الاسم الثاني</label><br>
+             <input type="text" id="studentSecondName" name="secondName" required>
+             </div>
+
+         <div class="wid">
+  <label for="fatherName">اسم الأب</label><br>
+  <input type="text" id="fatherName" name="fatherName" required>
+</div>
+
+<div class="wid">
+  <label for="collage">الكلية</label><br>
+  <input type="text" id="collage" name="college" required>
+</div>
+
+<div class="wid">
+  <label for="specialization">الاختصاص</label><br>
+  <input type="text" id="specialization" name="specialization" required>
+</div>
+
+<div class="wid">
+  <label for="number">الرقم الجامعي</label><br>
+  <input type="number" id="number" name="uniId" required>
+</div>
+
+<div class="wid">
+  <label for="year">السنة الجامعية</label><br>
+  <input type="number" id="year" name="year" required>
+</div>
+
+<div class="radio wid">
+  <div>
+    <input type="radio" id="firstRadio" name="studentState" value="مستجد">
+    <label for="firstRadio">مستجد</label>
+  </div>
+  <div>
+    <input type="radio" id="secondRadio" name="studentState" value="راسب">
+    <label for="secondRadio">راسب</label>
+  </div>
+</div>
+
+<div>
+  <label for="Email" class="label">Email</label><br>
+  <input type="email" id="Email" name="email" class="inp" required><br>
+</div>
+
+      <div class="wid">
+        <input type="submit" value="">
+      </div>
+            
+        </form>
+
+           
+    </div>
+    
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="js/student.js"></script>
+</body>
+</html>

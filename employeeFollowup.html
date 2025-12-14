@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <title>نموذج متابعة الغرفة</title>
+  <link rel="stylesheet" href="css/student.css">
+  <link rel="stylesheet" href="css/employee.css">
+</head>
+<body>
+  <div class="container">
+    <form id="followupForm">
+      <h1>نموذج متابعة الغرفة</h1>
+
+      <div class="wid">
+        <label for="roomNumber">رقم الغرفة</label><br>
+        <input type="text" id="roomNumber" name="roomNumber" required>
+      </div>
+
+      <div class="wid">
+        <label for="employeeName">اسم الموظف</label><br>
+        <input type="text" id="employeeName" name="employeeName" required>
+      </div>
+
+      <div class="wid">
+        <label for="checkDate">تاريخ عملية التشييك</label><br>
+        <input type="text" id="checkDate" name="checkDate" placeholder="YYYY-MM-DD">
+      </div>
+
+      <div class="wid">
+        <label for="securityNotes">ملاحظات الأمن</label><br>
+        <textarea id="securityNotes" name="securityNotes" rows="3"></textarea>
+      </div>
+
+      <div class="wid">
+        <label>يحتاج إلى متابعة أمنية</label>
+        <div class="radio wid">
+                <div>
+                    <input type="radio" id="firstRadio" name="studentState" value=" نعم ">
+                    <label for="firstRadio"> نعم </label>
+                </div>
+                <div>
+                    <input type="radio" id="secondRadio" name="studentState" value=" لا ">
+                    <label for="secondRadio"> لا </label>
+                </div>
+            </div>    
+      </div>
+
+      <div class="wid">
+        <label for="serviceNotes">ملاحظات خدمة</label><br>
+        <textarea id="serviceNotes" name="serviceNotes" rows="3"></textarea>
+      </div>
+
+      <div class="wid">
+        <label>يحتاج إلى صيانة</label>
+        <div class="radio wid">
+                <div>
+                    <input type="radio" id="firstRadio" name="studentState" value=" نعم ">
+                    <label for="firstRadio"> نعم </label>
+                </div>
+                <div>
+                    <input type="radio" id="secondRadio" name="studentState" value=" لا ">
+                    <label for="secondRadio"> لا </label>
+                </div>
+            </div>    
+      </div>
+
+      <div class="wid">
+        <input type="submit" value="حفظ">
+      </div>
+    </form>
+  </div>
+</body>
+</html>
